@@ -1,0 +1,46 @@
+.language-picker {
+    position: fixed;
+    right: 14px;
+    bottom: 14px;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    color: #172554;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.18);
+    font: 600 13px/1.2 "Segoe UI", "Noto Sans Ethiopic", "Abyssinica SIL", sans-serif;
+    cursor: pointer;
+}
+
+.language-picker:hover {
+    background: #f0fdf4;
+    border-color: #22c55e;
+}
+
+.language-picker:focus-visible {
+    outline: 3px solid #22c55e;
+    outline-offset: 2px;
+}
+
+.language-picker span {
+    padding: 5px 8px;
+    color: #14532d;
+}
+
+html[lang="am"] body {
+    font-family: "Noto Sans Ethiopic", "Abyssinica SIL", "Nyala", "Segoe UI", sans-serif;
+}
+
+@media (max-width: 480px) {
+    .language-picker {
+        right: 8px;
+        bottom: 8px;
+        gap: 5px;
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+}

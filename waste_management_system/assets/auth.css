@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f0fdf4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.auth-container {
+    width: 950px;
+    max-width: 100%;
+    background: white;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+}
+
+.auth-left {
+    background: linear-gradient(135deg, #14532d, #16a34a);
+    color: white;
+    padding: 60px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-left h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.auth-left p {
+    line-height: 1.8;
+    color: #dcfce7;
+}
+
+.auth-icon {
+    font-size: 100px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+.auth-right {
+    padding: 45px;
+}
+
+.auth-right h2 {
+    color: #14532d;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin: 10px 0 25px;
+}
+
+.auth-right label {
+    display: block;
+    font-weight: 600;
+    margin: 15px 0 8px;
+    color: #334155;
+}
+
+.auth-right input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.auth-right input:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px #dcfce7;
+}
+
+.auth-right button {
+    width: 100%;
+    background: #16a34a;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.auth-right button:hover {
+    background: #14532d;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #64748b;
+}
+
+.auth-footer a,
+.back-home,
+.success-message a {
+    color: #16a34a;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 25px;
+}
+
+.error-message {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.success-message {
+    background: #dcfce7;
+    color: #166534;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+@media(max-width: 700px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-left {
+        padding: 35px;
+    }
+
+    .auth-icon {
+        display: none;
+    }
+
+    .auth-right {
+        padding: 30px 22px;
+    }
+
+}
